@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+*.mp4
+*.mkv
+*.mov
+*.webm
+*.pdf
+*.pptx
+*_slides/
